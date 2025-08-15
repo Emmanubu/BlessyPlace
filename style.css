@@ -1,0 +1,966 @@
+body {
+    min-height: 100vh;
+    background-color: #C0C0C0;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+    margin: 5px 10px;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+}
+.nav-links li a {
+    text-decoration: none;
+    color: rgb(240, 0, 168);
+    font-size: 30px;
+    font-weight: 550;
+    padding: 20px;
+    padding-right: 30px;
+    margin: 100px 10px;
+    transition: all 0.3s ease;    
+}
+.nav-links li a:hover {
+    color: #353839;
+    font-size: 35px;
+}
+
+.nav-links li a.active {
+   color: black; /* Change color on hover */
+    background: rgba(192, 192, 192, 1); /* Change background on hover */
+    border: 6px solid rgb(240, 0, 168); /* Add border on hover */
+    border-radius: 1.5rem; /* Rounded corners */
+    padding: 5px 5px; /* Add padding when active */
+}
+.nav-links a {
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    object-fit: cover;
+}
+.order-btn {
+    background: linear-gradient(45deg, #A0A0A0, rgb(240, 0, 168), #000);
+    border: none;
+    padding: 1rem;
+    padding-bottom: 2rem;
+    padding-top: 1rem;
+    border-radius: 2rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer; /*great for buttons*/
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    margin-top: 1rem;
+    align-items: center; /* Center align items */
+    white-space: nowrap; /* Prevent text wrapping */
+      object-fit: cover;
+}
+.order-btn:hover {
+      transform: scale(1.05); /* Slightly enlarge the button on hover */
+    opacity: 0.9; /* Slightly fade the button on hover */
+}
+.navbar {
+   
+  margin: 0 auto; /* Center the navbar */
+  background-color: #E0E0E0; /* Change this to any color you like */
+  padding: 15px 0px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  vertical-align: middle;
+  height: 68px;
+  width: 100%;
+  margin-bottom: 0px;
+  margin-top: 0px;
+  position: fixed; /* Fix the navbar to the top */
+  top: 0; /* Position it at the top */
+  z-index: 999; /* Ensure the navbar stays on top */
+  gap: 20px; /* Add space between items */
+  object-fit: cover; /* Ensure the navbar covers the full width */
+}
+.nav-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 0px;
+}
+.frustrated {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 0px;
+    object-fit: cover; /* Ensure the navbar covers the full width */
+}
+.nav-right {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 0px;
+    object-fit: cover; /* Ensure the navbar covers the full width */
+}
+
+
+@media(max-width: 1080px) {
+   .navbar{
+    display: none; /* Hide the navbar on small screens */
+   }
+}
+   @media(min-width: 1081px) {
+    .main-box {
+        display: none; /* Hide the side menu on larger screens */
+    }
+}
+
+.side-menu {
+    position: absolute;
+    top: 1000px;
+    left: 0;
+    z-index: 100;
+    height: 650px;
+    width: 250px;
+    left: -250px; /* Hide the side menu off-screen */
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(4px);
+    box-shadow: 0 0 6px rgba(0, 0, 0, 0.1);
+    top: 0;
+}
+.side-menu .logo {
+    position: fixed;
+    width: 100%;
+    height: 50px;
+    text-align: center;
+    top: 20px;
+    box-shadow: 0 0 6px rgba(255, 255, 255, 0.5)
+}
+.side-menu .logo a {
+    color: #353839;
+    font-size: 25px;
+    font-weight: 700;
+    position: absolute;
+    left: 50px;
+    line-height: 60px;
+    text-decoration: none;
+}
+.side-menu .menu {
+    position: absolute;
+    top: 80px;
+    width: 100%;
+}
+.side-menu .menu li {
+    margin-top: 60px;
+    padding: 14px 20px;
+    list-style-type: none;
+    transition: all 0.2s linear;
+}
+
+.side-menu .menu i {
+    color: rgb(240, 0, 168);
+    font-size: 20px;
+    padding-right: 8px;
+
+} 
+.side-menu .menu a {
+    color: #353839;
+    font-size: 20px;
+    font-weight: 600;
+    text-decoration: none;
+}
+.side-menu .menu li:hover {
+    border-left: 5px solid white;
+    box-shadow: 0 0 4px rgb(240, 0, 168);
+}
+
+.side-menu .sc {
+    position: absolute;
+    left: 50%;
+    bottom: 20px;
+    transform: translateX(-50%);
+    cursor: pointer;
+    align-items: center;
+}
+
+.sc i {
+    color: white;
+    background: linear-gradient(45deg, white, #C0C0C0, rgb(240, 0, 168), black);
+    padding: 0.5rem;
+    margin: 2px 2px;
+    border-radius: 1.5rem;
+}
+.sc i:hover {
+    transform: scale(1.1);
+}
+.sc {
+    right: 0;
+}
+#check {
+    display: none; /* Hide the checkbox */
+}
+.main-box .btn-one i {
+    color: white;
+    font-size: 30px;
+    font-weight: 700;
+    position: absolute;
+    left: 16px;
+    line-height: 60px;
+    cursor: pointer;
+    opacity: 1;
+    transition: all 0.3s linear;
+}
+.side-menu .btn-two i {
+    color: rgb(240, 0, 168);
+    font-weight: 700;
+    font-size: 25px;
+    line-height:60px;
+    position: absolute;
+    left: 220px;
+    cursor: pointer;
+    opacity: 1;
+    transition: all 0.3s linear;
+}
+.btn-one i:hover{
+    font-size: 29px;
+}
+#check {
+    display: none; /* Hide the checkbox */
+}
+
+#check:checked ~ .side-menu {
+    left: 0px; /* Show the side menu when checked */
+    transition: all 0.3s linear;
+}
+#check:checked ~ .btn-one i {
+    opacity: 0; /* Hide the first icon when checked */
+}
+#check:checked ~ .btn-two i {
+    opacity: 1; /* Show the second icon when checked */
+}
+.main-content {
+    text-align: center;
+    margin: 20px;
+    list-style: none;
+}
+.products{
+    text-align: center;
+    margin: 20px;
+    list-style: none;
+}
+.treats {
+    text-align: center;
+    margin: 20px;
+    list-style: none;
+}
+.catering {
+    text-align: center;
+    margin: 20px;
+    list-style: none;
+}   
+main {
+    background-color: #C0C0C0;
+
+}
+.footer {
+    background-color: #000;
+    opacity: 0.6;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    padding: 1.5rem;
+    font-weight: 900;
+}
+.footer a {
+  color: #353839; /* Default color for links */
+  margin: 0 10px;
+  font-size: 24px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer a:hover {
+  color: #f39c12; /* Change color on hover */
+}
+.menu-cakeit {
+   background-color: #B0B0B0;
+    padding: 0.02px;
+    font-weight: 1000;
+}
+.review-cakeit {
+    background-color: #B0B0B0;
+    padding: 0.02px;
+    font-weight: 1000;
+}
+.about-cakeit {
+    background-color: #B0B0B0;
+    padding: 0.02px;
+    font-weight: 1000;
+}
+#products {
+    padding: 4rem 2rem;
+    background-color: #C0C0C0;
+    text-align: center;
+}
+#treats {
+    padding: 4rem 2rem;
+    background-color: #C0C0C0;
+    text-align: center;
+}
+#catering {
+    padding: 4rem 2rem;
+    background-color: #C0C0C0;
+    text-align: center;
+}
+h3 {
+    font-size: 2rem;
+    margin-bottom: 2.5rem;
+    color: rgb(240, 0, 168)
+}
+.product-grid {
+    display: grid;
+   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /*You must have max-width to do this*/
+    gap: 2rem;
+    max-width: 1100px;
+    margin: 0 auto; /* Center the grid */
+}
+.product-card {
+ background-color: white;
+ opacity: 0.9; /* Set initial opacity */
+ border-radius: 1.5rem;
+ box-shadow:  0 4px 12px rgba(0,0,0,0.1);
+ overflow: auto; /* Allow overflow for content */
+ transition: transform 0.3s ease; /* For size we use transform and for color we use color */
+ display: flex; /* Used in cards*/
+    flex-direction: column; /* Stack children vertically */
+    justify-content: center; /* Space out children */
+    padding: 1.2rem;
+    align-items: center; /* Center align items */   
+}
+.product-card:hover {
+    transform: translateY(-10px); /* Slightly lift the card on hover */
+}
+.product-card p {
+ font-size: 1.1rem;
+ color: #353839;
+ line-height: 1.5;
+ margin-bottom: 1.5rem;
+ font-weight: 700;
+ flex-grow: 1; /* Allow the paragraph to grow and fill available space */
+}
+.book-btn {
+    background: linear-gradient(45deg, #A0A0A0, rgb(240, 0, 168), #000);
+    border: none;
+    padding: 0.2rem 1.5rem;
+    border-radius: 2rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer; /*great for buttons*/
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    margin-top: 1rem;
+    align-items: center; /* Center align items */
+}
+.book-btn:hover {
+    transform: scale(1.05); /* Slightly enlarge the button on hover */
+    opacity: 0.9; /* Slightly fade the button on hover */
+}
+
+.cater-btn {
+    background: linear-gradient(45deg, #A0A0A0, rgb(240, 0, 168), #353839);
+    border: none;
+    color: #ddd;
+    padding: 0.2rem 1.5rem;
+    border-radius: 2rem;
+    font-size: 0.95rem;
+    font-weight:800;
+    cursor: pointer; /*great for buttons*/
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    margin-top: 1rem;
+    align-items: center; /* Center align items */
+}
+.cater-btn:hover {
+    transform: scale(1.05); /* Slightly enlarge the button on hover */
+    opacity: 0.9; /* Slightly fade the button on hover */
+}
+.review-btn {
+    background: linear-gradient(45deg, #A0A0A0, rgb(240, 0, 168), #000);
+    border: none;
+    padding: 0.2rem 1.5rem;
+    border-radius: 2rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer; /*great for buttons*/
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    margin-top: 1rem;
+    align-items: center; /* Center align items */
+}
+.review-btn:hover {
+    transform: scale(1.05); /* Slightly enlarge the button on hover */
+    opacity: 0.9; /* Slightly fade the button on hover */
+}
+#about h1, h2 {
+    color: rgb(240, 0, 168);
+    font-weight: 900;
+}
+#about p {
+    color: #353839;
+    font-size: 1.1rem;
+    font-weight: 700;
+    line-height: 1.6;/*Important in text*/
+    margin-bottom: 1.5rem;
+}
+.review {
+      background: #fff;
+  border-radius: 1.5rem;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  margin-bottom: 2rem;
+  text-align: left;
+  transition: transform 0.3s ease;
+}
+.review:hover {
+    transform: translateY(-10px); /* Slightly lift the review on hover */ 
+}
+.review p {
+    color: #353839;
+    font-size: 1.1rem;
+    font-weight: 700;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+.review-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    max-width: 1100px;
+    margin: 0 auto; /* Center the grid */
+}
+.mission li {
+     color: #000;
+    font-size: 1.1rem;
+    font-weight: 700;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+    padding-left: 1.5rem; /* Add padding to the left for better readability */
+    position: relative; /* Position relative for pseudo-element */
+}
+.about {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+.about-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #fff;
+    border-radius: 1.5rem;  
+    box-shadow: 0, 4px, 16px, rgba(0, 0, 0, 0.1);
+    overflow: hidden; /* Prevent overflow */
+    transition: transform 0.3s ease;
+    padding: 2rem;
+    flex-wrap: wrap; /* Allow wrapping for smaller screens */
+}
+.about-card:hover {
+    transform: translateY(-10px); /* Slightly lift the card on hover */
+}
+
+.about-text {
+    flex: 1; /* Allow text to take available space */
+    padding: 1rem 2rem; /* Add padding for better spacing */
+}
+.about-text h1, .about-text h2 {
+    color: rgb(240, 0, 168);
+    font-size: 2rem;
+    font-weight: 900;
+    margin-bottom: 1rem;
+}
+.about-text p, .about-text ul {
+    color: #353839;
+    font-size: 1.1rem;
+    font-weight: 700;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+.about-text ul {
+    list-style-type: disc; /* Use disc for bullet points */
+    padding-left: 1.5rem; /* Add padding to the left for better readability */
+}
+.about-text li {
+    margin-bottom: 0.5rem; /* Add space between list items */
+    list-style-type: disc; /* Use disc for bullet points */
+}
+.about-image {
+    flex: 1; /* Allow image to take available space */
+    padding: 1rem; /* Add padding for better spacing */
+    text-align: center; /* Center align the image */
+}
+.about-image img {
+    width: 100%; /* Make image responsive */
+    height: auto; /* Maintain aspect ratio */
+    border-radius: 10px; /* Add rounded corners */
+    object-fit: cover; /* Cover the container without stretching */
+    transition: transform 0.3s ease; /* Smooth transition for hover effect */
+    max-width: 400px; /* Limit maximum width for larger screens */  
+}
+.about-image img:hover {
+    transform: scale(1.05); /* Slightly enlarge the image on hover */
+}
+@media (max-width: 768px) {
+  .about-card {
+    flex-direction: column; /* stack */
+  }
+
+  .about-card img {
+    width: 100%; /* full width of container */
+  }
+}
+.menu-category {
+    margin: 4rem 2rem;
+}
+.menu-category p {
+    color: #353839;
+    font-size: 1.1rem;
+    font-weight: 700;
+    line-height: 1.6; /* Important in text */
+    margin-bottom: 1.5rem;
+    align-items: center; /* Center align items */
+    text-align: center; /* Center align text */ 
+}
+.menu-category h3 {
+    font-size: 2rem;
+    margin-bottom: 2.5rem;
+    color: rgb(240, 0, 168);
+    text-align: center; /* Center align the heading */
+}
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /*You must have max-width to do this*/
+    gap: 2rem;
+    max-width: 1100px;
+    margin: 0 auto; /* Center the grid */
+}
+
+.menu-item {
+    background-color: white;
+    opacity: 0.9; /* Set initial opacity */
+    border-radius: 1.5rem;
+    box-shadow:  0 4px 12px rgba(0,0,0,0.1);
+    overflow: auto; /* Allow overflow for content */
+    transition: transform 0.3s ease; /* For size we use transform and for color we use color */
+    display: flex; /* Used in cards*/
+    flex-direction: column; /* Stack children vertically */
+    justify-content: space-between; /* Space out children */
+    padding: 1.5rem;
+    align-items: center; /* Center align items */   
+}
+.menu-item:hover {
+    transform: translateY(-10px); /* Slightly lift the card on hover */
+}
+.menu-item img {
+    width: 100%; /* Make image responsive */
+    height: 180px;  /* Set a fixed height for uniformity */
+    border-radius: 10px; /* Add rounded corners */
+    object-fit: cover; /* Cover the container without stretching */
+    margin-bottom: 1rem; /* Add space below the image */
+}
+#custom-orders {
+    margin-top: 3rem;
+}
+.hero-image img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+}
+/* Cart container */
+.cart {
+  max-width: 400px;
+  background-color: #f8f8f8;
+  border: 1px solid #ddd;
+  padding: 20px;
+  margin: 30px auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* Cart title */
+.cart h2 {
+  font-size: 24px;
+  margin-bottom: 15px;
+  color: #333;
+  text-align: center;
+}
+
+/* Cart items list */
+#cart-items {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+#cart-items li {
+  padding: 10px;
+  margin-bottom: 10px;
+  background-color: #fff;
+  border-radius: 5px;
+  border-left: 4px solid #ffa500;
+  font-size: 16px;
+  color: #444;
+}
+
+/* Total price */
+.cart p {
+  font-weight: bold;
+  font-size: 18px;
+  text-align: center;
+  color: #000;
+}
+.add-to-cart {
+       background-color: #50C878;
+       background: linear-gradient(45deg, 	#FF6EC7,#FFBCD9, white);
+ border: none;
+ padding: 0.2rem 1.5rem;
+ border-radius: 2rem;
+ font-size: 0.95rem;
+    font-weight: 600;
+ cursor: pointer; /*great for buttons*/
+ text-decoration: none;
+    transition: all 0.3s ease;
+    margin-top: 1rem;
+    align-items: center; /* Center align items */
+}
+.add-to-cart:hover {
+    background-color: #50C878;
+    transform: scale(1.06);
+}
+#clear-cart {
+    background: linear-gradient(45deg, 	red, #800000, white);
+    border: none;
+    padding: 0.5rem 1.5rem;
+    padding-top: 0.1rem;
+    border-radius: 2rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer; /*great for buttons*/
+    text-decoration: none;
+    transition: all 0.3s ease;
+    margin-top: 1rem;
+    align-items: center; /* Center align items */
+    justify-content: center;
+    text-align: center;
+}
+#clear-cart i {
+    margin: 3px 5px;
+}
+#checkout-btn {
+    background: linear-gradient(45deg, #76FF7A, #98FB98,white);
+    border: none;
+    padding: 0.5rem 1.5rem;
+    padding-top: 0.1rem;
+    border-radius: 2rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer; /*great for buttons*/
+    text-decoration: none;
+    transition: all 0.3s ease;
+    margin-top: 1rem;
+    align-items: center; /* Center align items */
+    justify-content: center;
+    text-align: center;
+    font-size: 1rem;
+}
+#checkout-btn i {
+    margin: 3px 5px;
+}.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.popup-box {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+#confirm-send {
+    background: linear-gradient(45deg, #76FF7A, #98FB98,white);
+    border: none;
+    padding: 0.5rem 1.5rem;
+    padding-top: 0.5rem;
+    border-radius: 2rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer; /*great for buttons*/
+    text-decoration: none;
+    transition: all 0.3s ease;
+    margin-top: 1rem;
+    align-items: center; /* Center align items */
+    justify-content: center;
+    text-align: center;
+    font-size: 1rem;
+}
+#close-summary {
+    background: linear-gradient(45deg, 	red, #800000, white);
+    border: none;
+    padding: 0.5rem 1.5rem;
+    padding-top: 0.5rem;
+    border-radius: 2rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer; /*great for buttons*/
+    text-decoration: none;
+    transition: all 0.3s ease;
+    margin-top: 1rem;
+    align-items: center; /* Center align items */
+    justify-content: center;
+    text-align: center;
+}
+#close-success {
+    background: linear-gradient(45deg, #A0A0A0, #C0C0C0, #E0E0E0);
+    border: none;
+    padding: 0.5rem 1.5rem;
+    padding-top: 0.5rem;
+    border-radius: 2rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer; /*great for buttons*/
+    text-decoration: none;
+    transition: all 0.3s ease;
+    margin-top: 1rem;
+    align-items: center; /* Center align items */
+    justify-content: center;
+    text-align: center;
+}
+#confirm-clear {
+     background: linear-gradient(45deg, #A0A0A0, #C0C0C0, #E0E0E0);
+    border: none;
+    padding: 0.5rem 1.5rem;
+    padding-top: 0.5rem;
+    border-radius: 2rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer; /*great for buttons*/
+    text-decoration: none;
+    transition: all 0.3s ease;
+    margin-top: 1rem;
+    align-items: center; /* Center align items */
+    justify-content: center;
+    text-align: center;
+}
+#cancel-clear {
+     background: linear-gradient(45deg, #A0A0A0, #C0C0C0, #E0E0E0);
+    border: none;
+    padding: 0.5rem 1.5rem;
+    padding-top: 0.5rem;
+    border-radius: 2rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer; /*great for buttons*/
+    text-decoration: none;
+    transition: all 0.3s ease;
+    margin-top: 1rem;
+    align-items: center; /* Center align items */
+    justify-content: center;
+    text-align: center;
+}
+.popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+.popup-content {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  text-align: center;
+}
+.hidden {
+  display: none;
+}
+#confirm-remove {
+     background: linear-gradient(45deg, #A0A0A0, #C0C0C0, #E0E0E0);
+    border: none;
+    padding: 0.5rem 1.5rem;
+    padding-top: 0.5rem;
+    border-radius: 2rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer; /*great for buttons*/
+    text-decoration: none;
+    transition: all 0.3s ease;
+    margin-top: 1rem;
+    align-items: center; /* Center align items */
+    justify-content: center;
+    text-align: center;
+}
+#cancel-remove {
+     background: linear-gradient(45deg, #A0A0A0, #C0C0C0, #E0E0E0);
+    border: none;
+    padding: 0.5rem 1.5rem;
+    padding-top: 0.5rem;
+    border-radius: 2rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer; /*great for buttons*/
+    text-decoration: none;
+    transition: all 0.3s ease;
+    margin-top: 1rem;
+    align-items: center; /* Center align items */
+    justify-content: center;
+    text-align: center;
+}
+#order-summary-popup button {
+    text-align: center;
+    justify-content: center;
+}
+#confirm-btn {
+     background: linear-gradient(45deg, #A0A0A0, #C0C0C0, #E0E0E0);
+    border: none;
+    padding: 0.5rem 1.5rem;
+    padding-top: 0.5rem;
+    border-radius: 2rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer; /*great for buttons*/
+    text-decoration: none;
+    transition: all 0.3s ease;
+    margin-top: 1rem;
+    align-items: center; /* Center align items */
+    justify-content: center;
+    text-align: center;
+}
+#cancel-btn {
+     background: linear-gradient(45deg, #A0A0A0, #C0C0C0, #E0E0E0);
+    border: none;
+    padding: 0.5rem 1.5rem;
+    padding-top: 0.5rem;
+    border-radius: 2rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer; /*great for buttons*/
+    text-decoration: none;
+    transition: all 0.3s ease;
+    margin-top: 1rem;
+    align-items: center; /* Center align items */
+    justify-content: center;
+    text-align: center;
+}
+#success-popup p {
+  background: white;
+  padding: 1rem 2rem;
+  border-radius: 10px;
+  font-size: 18px;
+  text-align: center;
+}
+
+#success-popup button {
+  margin-top: 10px;
+  display: block;
+  padding: 5px 10px;
+  margin-left: auto;
+  margin-right: auto;
+}
+#confirm-order {
+    background: linear-gradient(45deg, #76FF7A, #98FB98,white);
+    border: none;
+    padding: 0.5rem 1.5rem;
+    padding-top: 0.5rem;
+    border-radius: 2rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer; /*great for buttons*/
+    text-decoration: none;
+    transition: all 0.3s ease;
+    margin-top: 1rem;
+    align-items: center; /* Center align items */
+    justify-content: center;
+    text-align: center;
+    font-size: 1rem;
+}
+#cancel-order {
+     background: linear-gradient(45deg, 	red, #800000, white);
+    border: none;
+    padding: 0.5rem 1.5rem;
+    padding-top: 0.5rem;
+    border-radius: 2rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer; /*great for buttons*/
+    text-decoration: none;
+    transition: all 0.3s ease;
+    margin-top: 1rem;
+    align-items: center; /* Center align items */
+    justify-content: center;
+    text-align: center;
+}
+/* Review Success Popup */
+.review-success-popup {
+  position: fixed;
+  top: 30%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #4caf50;
+  color: white;
+  padding: 20px 30px;
+  border-radius: 10px;
+  font-weight: bold;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+  z-index: 9999;
+  display: none;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.review-success-popup.show {
+  display: block;
+  opacity: 1;
+}
+#thanks-popup {
+  display: none; /* hidden by default */
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #4CAF50;
+  color: white;
+  padding: 15px 20px;
+  border-radius: 8px;
+  box-shadow: 0px 4px 6px rgba(0,0,0,0.2);
+  z-index: 9999;
+}
+
+#thanks-popup .popup-content {
+  position: relative;
+}
+
+#thanks-popup #close-popup {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  cursor: pointer;
+  background: white;
+  color: black;
+  font-weight: bold;
+  border-radius: 50%;
+  padding: 3px 8px;
+}
